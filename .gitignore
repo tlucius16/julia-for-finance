@@ -1,6 +1,15 @@
 # Downloaded and generated data (recreated by running the chapters)
 data/
 
+# Rebuildable report output and local Python environment
+output/
+outputs/
+experiments/standalone/
+node_modules/
+tmp/pdfs/
+.venv/
+__pycache__/
+
 # Editor and OS files
 .vscode/
 .DS_Store
